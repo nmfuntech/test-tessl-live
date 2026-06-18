@@ -42,3 +42,4 @@ Each habit has a unique auto-generated `id`, a `name` (string), and a `color` (C
 
 - All habits survive a full page reload (read from localStorage on mount)
   `[@test] ../src/__tests__/habit-management/persistence.test.js`
+

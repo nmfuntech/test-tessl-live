@@ -1,3 +1,4 @@
+// GENERATED FROM SPEC: specs/history-grid.spec.md
 import { localDateStr } from '../utils/dateUtils'
 
 const DAYS = 364

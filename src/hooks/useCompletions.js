@@ -1,3 +1,4 @@
+// GENERATED FROM SPEC: specs/completion-tracking.spec.md
 import { useState, useEffect } from 'react'
 import { localDateStr } from '../utils/dateUtils'
 

@@ -38,3 +38,4 @@ Completions are stored in `localStorage` under the key `completions` as a map of
 
 - Completions survive a full page reload
   `[@test] ../src/__tests__/completion-tracking/persistence.test.js`
+

@@ -1,3 +1,4 @@
+// GENERATED FROM SPEC: specs/completion-tracking.spec.md
 import { useState } from 'react'
 import { HistoryGrid } from './HistoryGrid'
 import { HabitForm } from './HabitForm'
@@ -41,7 +42,10 @@ export function HabitRow({ habit, isCompletedToday, streak, completionDates, onT
         </button>
         <button onClick={() => setEditing(true)} style={{ background: 'none', border: 'none', cursor: 'pointer', fontSize: 16 }} aria-label="Modifica">✏️</button>
         <button onClick={() => onDelete(habit.id)} style={{ background: 'none', border: 'none', cursor: 'pointer', fontSize: 16 }} aria-label="Elimina">🗑️</button>
-        <button onClick={() => setShowHistory(h => !h)} style={{ background: 'none', border: 'none', cursor: 'pointer', fontSize: 13, color: '#6b7280' }}>
+        <button
+          onClick={() => setShowHistory(h => !h)}
+          style={{ background: 'none', border: 'none', cursor: 'pointer', fontSize: 13, color: '#6b7280' }}
+        >
           {showHistory ? '▲' : '▼'} storico
         </button>
       </div>
