@@ -40,7 +40,7 @@ export function HistoryGrid({ color, completionDates }) {
           return (
             <div
               key={date}
-              title={`${date} — ${done ? 'completato' : 'non completato'}`}
+              title={`${date} — ${done ? 'completed' : 'not completed'}`}
               style={{
                 width: 12,
                 height: 12,
