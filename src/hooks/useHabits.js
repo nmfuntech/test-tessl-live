@@ -19,7 +19,7 @@ export function useHabits() {
 
   function addHabit({ name, color }) {
     const trimmed = name.trim()
-    if (!trimmed || !color) throw new Error('name and color are required')
+    if (!trimmed || !color) throw new Error('Nome e colori sono obbligatori')
     const habit = { id: crypto.randomUUID(), name: trimmed, color }
     setHabits(prev => [...prev, habit])
     return habit
