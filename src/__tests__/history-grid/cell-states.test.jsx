@@ -26,5 +26,5 @@ test('each cell has a tooltip with date and status', () => {
   const todayCell = [...container.querySelectorAll('[title]')].find(el =>
     el.getAttribute('title').startsWith(TODAY)
   )
-  expect(todayCell.getAttribute('title')).toContain('completato')
+  expect(todayCell.getAttribute('title')).toContain('completed')
 })

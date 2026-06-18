@@ -26,7 +26,7 @@ Each habit displays a scrollable grid of day cells modelled on the GitHub contri
   `[@test] ../src/__tests__/history-grid/cell-states.test.jsx`
 - Future days are not shown
   `[@test] ../src/__tests__/history-grid/cell-states.test.jsx`
-- Hovering a cell shows a tooltip with the date and completion status
+- Hovering a cell shows a tooltip with the date and completion status (in English: "completed" / "not completed")
   `[@test] ../src/__tests__/history-grid/cell-states.test.jsx`
 
 ## Reactivity
