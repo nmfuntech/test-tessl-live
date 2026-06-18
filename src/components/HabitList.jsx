@@ -1,3 +1,4 @@
+// GENERATED FROM SPEC: specs/habit-management.spec.md
 import { HabitRow } from './HabitRow'
 
 export function HabitList({ habits, isCompletedToday, getStreak, getCompletionDates, onToggle, onUpdate, onDelete }) {

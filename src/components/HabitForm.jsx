@@ -1,3 +1,4 @@
+// GENERATED FROM SPEC: specs/habit-management.spec.md
 import { useState } from 'react'
 
 const COLORS = ['#ef4444', '#f97316', '#eab308', '#22c55e', '#3b82f6', '#8b5cf6', '#ec4899']
@@ -32,18 +33,27 @@ export function HabitForm({ initial = {}, onSubmit, onCancel }) {
             aria-label={`colore ${c}`}
             onClick={() => setColor(c)}
             style={{
-              width: 28, height: 28, borderRadius: '50%', background: c, border: color === c ? '3px solid #000' : '2px solid transparent', cursor: 'pointer',
+              width: 28, height: 28, borderRadius: '50%', background: c,
+              border: color === c ? '3px solid #000' : '2px solid transparent',
+              cursor: 'pointer',
             }}
           />
         ))}
       </div>
       {error && <span role="alert" style={{ color: '#ef4444', fontSize: 13 }}>{error}</span>}
       <div style={{ display: 'flex', gap: 8 }}>
-        <button type="submit" style={{ padding: '8px 16px', borderRadius: 6, background: '#3b82f6', color: '#fff', border: 'none', cursor: 'pointer' }}>
+        <button
+          type="submit"
+          style={{ padding: '8px 16px', borderRadius: 6, background: '#3b82f6', color: '#fff', border: 'none', cursor: 'pointer' }}
+        >
           Salva
         </button>
         {onCancel && (
-          <button type="button" onClick={onCancel} style={{ padding: '8px 16px', borderRadius: 6, border: '1px solid #ccc', cursor: 'pointer' }}>
+          <button
+            type="button"
+            onClick={onCancel}
+            style={{ padding: '8px 16px', borderRadius: 6, border: '1px solid #ccc', cursor: 'pointer' }}
+          >
             Annulla
           </button>
         )}

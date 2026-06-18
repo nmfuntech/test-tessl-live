@@ -33,3 +33,4 @@ Each habit displays a scrollable grid of day cells modelled on the GitHub contri
 
 - Toggling today's completion immediately updates the corresponding cell without a page reload
   `[@test] ../src/__tests__/history-grid/reactivity.test.jsx`
+

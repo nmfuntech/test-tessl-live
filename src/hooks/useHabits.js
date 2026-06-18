@@ -1,3 +1,4 @@
+// GENERATED FROM SPEC: specs/habit-management.spec.md
 import { useState, useEffect } from 'react'
 
 const STORAGE_KEY = 'habits'
@@ -29,7 +30,11 @@ export function useHabits() {
     const trimmed = name?.trim()
     if (trimmed !== undefined && !trimmed) throw new Error('name cannot be empty')
     setHabits(prev =>
-      prev.map(h => (h.id === id ? { ...h, ...(trimmed ? { name: trimmed } : {}), ...(color ? { color } : {}) } : h))
+      prev.map(h =>
+        h.id === id
+          ? { ...h, ...(trimmed ? { name: trimmed } : {}), ...(color ? { color } : {}) }
+          : h
+      )
     )
   }
 
